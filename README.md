@@ -20,3 +20,23 @@ For this example, when the program reaches `7`, it needs `2` to make `9`. Since 
 ```text
 [0, 1]
 ```
+
+## Add Two Numbers
+
+The [add_two_numbers.py](add_two_numbers.py) program adds two numbers represented by linked lists. Each list stores one digit per node in reverse order, so `2 -> 4 -> 3` represents `342`.
+
+### How it works
+
+The program walks through both lists one node at a time. It adds the current digits and the carry from the previous addition. The last digit of the sum (`total % 10`) becomes the next result node, and the carry (`total // 10`) is added during the next step. Missing digits are treated as zero. The loop continues while either list has digits or a carry remains.
+
+A dummy node provides a convenient starting point for building the result list. The answer begins at `dummy.next`, which skips that placeholder node.
+
+### Example
+
+The sample adds `2 -> 4 -> 3` (342) and `5 -> 6 -> 4` (465), producing `7 -> 0 -> 8` (807).
+
+### Output
+
+```text
+[7, 0, 8]
+```
