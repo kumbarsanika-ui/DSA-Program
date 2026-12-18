@@ -40,3 +40,17 @@ The sample adds `2 -> 4 -> 3` (342) and `5 -> 6 -> 4` (465), producing `7 -> 0 -
 ```text
 [7, 0, 8]
 ```
+
+## Palindrome Number
+
+The [palindrome_number.py](palindrome_number.py) program checks whether an integer reads the same forward and backward. The example uses `121`, which is a palindrome.
+
+### How it works
+
+Negative numbers are immediately rejected because the minus sign does not appear at the end when the number is reversed. The program saves the original number, then repeatedly takes the last digit with `x % 10` and appends it to `reverse` using `reverse * 10 + digit`. It removes each processed digit with integer division (`x // 10`). Finally, it compares the reversed number with the original. For `0`, the loop does not run, and the comparison correctly returns `True`.
+
+### Output
+
+```text
+True
+```
