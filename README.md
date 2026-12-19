@@ -54,3 +54,19 @@ Negative numbers are immediately rejected because the minus sign does not appear
 ```text
 True
 ```
+
+## Roman to Integer
+
+The [roman_to_integer.py](roman_to_integer.py) program converts a Roman numeral into an integer. The example converts `MCMXCIV`.
+
+### How it works
+
+The `values` dictionary maps each Roman numeral character to its integer value. The program checks each character against the one after it. If the current value is smaller, it subtracts that value because the character is part of a subtractive pair, such as `I` before `V` in `IV`. Otherwise, it adds the value. The last character is always added because it has no following character to compare.
+
+For `MCMXCIV`, the calculation is `1000 + 100 - 1000 + 100 - 10 + 5 - 1`, which equals `1994`.
+
+### Output
+
+```text
+1994
+```
