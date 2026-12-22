@@ -70,3 +70,19 @@ For `MCMXCIV`, the calculation is `1000 + 100 - 1000 + 100 - 10 + 5 - 1`, which 
 ```text
 1994
 ```
+
+## Longest Common Prefix
+
+The [longest_common_prefix.py](longest_common_prefix.py) program finds the longest string that appears at the beginning of every word in a list. The example uses `flower`, `flow`, and `flight`.
+
+### How it works
+
+The program starts with the first word as the possible prefix. It checks each remaining word with `startswith(prefix)`. If a word does not begin with the current prefix, the program removes the prefix's last character and checks again. It returns an empty string if no prefix remains; otherwise, after all words match, it returns the shared prefix.
+
+For the example, the candidate shrinks from `flower` until it is `fl`, which begins all three words.
+
+### Output
+
+```text
+fl
+```
