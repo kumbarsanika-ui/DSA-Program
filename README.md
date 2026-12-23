@@ -86,3 +86,19 @@ For the example, the candidate shrinks from `flower` until it is `fl`, which beg
 ```text
 fl
 ```
+
+## Longest Substring Without Repeating Characters
+
+The [longest_substring_without_repeating_characters.py](longest_substring_without_repeating_characters.py) program returns the length of the longest substring that contains no repeated characters. The example uses `abcabcbb`.
+
+### How it works
+
+The program keeps a sliding window of unique characters between the `left` and `right` indices. The `seen` set stores the characters currently in that window. As each character is added from the right, if it is already in `seen`, the program removes characters from the left and moves `left` forward until the repeated character is no longer in the window. It then adds the new character and updates `max_length` with the current window size (`right - left + 1`).
+
+For `abcabcbb`, the longest substring without repeated characters is `abc`, with length `3`.
+
+### Output
+
+```text
+3
+```
