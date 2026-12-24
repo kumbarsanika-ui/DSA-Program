@@ -41,6 +41,26 @@ The sample adds `2 -> 4 -> 3` (342) and `5 -> 6 -> 4` (465), producing `7 -> 0 -
 [7, 0, 8]
 ```
 
+## Merge Two Sorted Lists
+
+The [merge_two_sorted_lists.py](merge_two_sorted_lists.py) program merges two sorted linked lists into one sorted linked list.
+
+### Example
+
+The example merges `1 -> 2 -> 4` and `1 -> 3 -> 4`.
+
+### How it works
+
+The program creates a dummy node to make it easy to build the merged list. While both input lists still have nodes, it compares their values and links the smaller node to the result. It then advances the selected input and the result pointer. When one input list is empty, the remaining nodes from the other list are already sorted, so they are attached directly. Returning `dummy.next` skips the placeholder node.
+
+The helper functions build linked lists from Python lists and convert the merged list back to a Python list for display.
+
+### Output
+
+```text
+[1, 1, 2, 3, 4, 4]
+```
+
 ## Palindrome Number
 
 The [palindrome_number.py](palindrome_number.py) program checks whether an integer reads the same forward and backward. The example uses `121`, which is a palindrome.
