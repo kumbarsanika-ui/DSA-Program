@@ -122,3 +122,17 @@ For `abcabcbb`, the longest substring without repeated characters is `abc`, with
 ```text
 3
 ```
+
+## Valid Parentheses
+
+The [valid_parentheses.py](valid_parentheses.py) program checks whether every opening parenthesis has a matching closing parenthesis in the correct order. The example uses `()[]{}`.
+
+### How it works
+
+The `stack` stores opening brackets that have not been matched yet. The `pairs` dictionary maps each closing bracket to its corresponding opening bracket. When the program reads an opening bracket, it pushes it onto the stack. When it reads a closing bracket, it returns `False` if the stack is empty or its top bracket does not match; otherwise, it removes the matching opening bracket. At the end, the string is valid only if the stack is empty, meaning every opening bracket was matched.
+
+### Output
+
+```text
+True
+```
